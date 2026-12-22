@@ -1,0 +1,131 @@
+/* Reset & Base Styles */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f8f9fa;
+        color: #2c3e50;
+        line-height: 1.6;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .container {
+        max-width: 800px;
+        margin: 40px auto;
+        padding: 0 20px;
+        flex: 1;
+    }
+
+    /* Header */
+    header {
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    h1 {
+        color: #1a3a5c;
+        font-size: 2rem;
+        margin-bottom: 8px;
+    }
+
+    .subtitle {
+        color: #6c757d;
+        font-size: 1.1rem;
+    }
+
+    /* Input Section */
+    .input-section {
+        background: white;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        margin-bottom: 30px;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 10px;
+        font-weight: 600;
+        color: #1a3a5c;
+    }
+
+    input[type="text"] {
+        width: 100%;
+        padding: 14px;
+        border: 2px solid #e9ecef;
+        border-radius: 8px;
+        font-size: 1rem;
+        transition: border-color 0.3s;
+    }
+
+    input[type="text"]:focus {
+        outline: none;
+        border-color: #1a3a5c;
+    }
+
+    button#generateBtn {
+        width: 100%;
+        margin-top: 15px;
+        padding: 14px;
+        background-color: #1a3a5c;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background-color 0.3s;
+    }
+
+    button#generateBtn:hover {
+        background-color: #15304d;
+    }
+
+    /* Result Section */
+    #resultSection {
+        background: white;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    }
+
+    #resultSection h2 {
+        color: #1a3a5c;
+        margin-bottom: 20px;
+        border-bottom: 2px solid #e9ecef;
+        padding-bottom: 10px;
+    }
+
+    .brief-content {
+        white-space: pre-wrap; /* Preserves AI formatting */
+        font-size: 1rem;
+        line-height: 1.8;
+    }
+
+    .disclaimer {
+        margin-top: 20px;
+        font-size: 0.85rem;
+        color: #dc3545;
+        font-style: italic;
+    }
+
+    /* Footer */
+    footer {
+        text-align: center;
+        padding: 20px;
+        color: #6c757d;
+        font-size: 0.9rem;
+        margin-top: auto;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+        h1 { font-size: 1.5rem; }
+        .input-section, #resultSection { padding: 20px; }
+    }

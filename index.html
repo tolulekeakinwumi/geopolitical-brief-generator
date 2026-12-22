@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Diplomatic Policy Brief Generator</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <header>
+                <h1>🌍 Diplomatic Policy Brief Generator</h1>
+                <p>AI-Powered Executive Summaries for IR Professionals</p>
+            </header>
+
+            <main>
+                <div class="input-section">
+                    <label for="topicInput">Enter Country, Treaty, or Event:</label>
+                    <input type="text" id="topicInput" placeholder="e.g., ECOWAS Security Protocol...">
+                    <button id="generateBtn">Generate Brief</button>
+                </div>
+
+                <div id="resultSection" style="display:none;">
+                    <h2>Executive Policy Brief</h2>
+                    <div id="briefContent"></div>
+                    <p class="disclaimer">⚠️ AI-generated. Verify with primary sources.</p>
+                </div>
+            </main>
+
+            <footer>
+                <p>Built by Toluleke Akinwumi | IR Student & Web Developer</p>
+            </footer>
+        </div>
+
+       <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+        <script src="script.js"></script>
+    </body>
+    </html>
